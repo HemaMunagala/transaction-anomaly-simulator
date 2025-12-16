@@ -1,0 +1,159 @@
+/* GLOBAL PAGE LAYOUT */
+body {
+  background: #f5f7fa;
+  margin: 0;
+  padding: 0;
+  font-family: "Inter", sans-serif;
+}
+
+.container {
+  max-width: 950px;
+  margin: 20px auto 40px auto;
+  padding: 20px;
+}
+
+/************* HEADER *************/
+.header-bar {
+  width: 100%;
+  background: #2c3e50;
+  padding: 18px 0;
+  margin-bottom: 25px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.15);
+}
+
+.header-title {
+  color: white;
+  text-align: center;
+  font-size: 26px;
+  font-weight: 600;
+  margin: 0;
+  letter-spacing: 1px;
+}
+
+/************* LANDING PAGE *************/
+.landing-box {
+  background: white;
+  padding: 35px;
+  border-radius: 12px;
+  text-align: center;
+  max-width: 700px;
+  margin: 40px auto;
+  border: 1px solid #ddd;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+}
+
+.landing-title {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.landing-sub {
+  font-size: 16px;
+  color: #333;
+  margin-bottom: 25px;
+}
+
+/************* TAB BAR *************/
+.tab-bar {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+  margin-bottom: 25px;
+}
+
+.tab-btn {
+  padding: 10px 16px;
+  border: none;
+  background: #e6e6e6;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 15px;
+  transition: 0.25s;
+  font-family: "Inter", sans-serif;
+}
+
+.tab-btn:hover {
+  background: #d5d5d5;
+}
+
+.tab-btn.active {
+  background: #4a90e2;
+  color: white;
+  font-weight: 600;
+}
+
+.tab-btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+/************* TRANSACTION CARDS *************/
+.transaction-card {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-left: 5px solid #4a90e2;
+  border: 1px solid #d9d9d9;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+
+/************* INPUT ROW *************/
+.op-input-row {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+/************* INPUT FIELDS *************/
+input, select {
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  font-family: "Inter", sans-serif;
+}
+
+/************* BUTTONS *************/
+.btn {
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  border: none;
+  font-size: 14px;
+  transition: 0.2s;
+}
+
+.btn-primary {
+  background: #4a90e2;
+  color: white;
+}
+
+.btn-danger {
+  background: #d9534f;
+  color: white;
+}
+
+.btn:hover {
+  opacity: 0.9;
+}
+
+/************* SECTION BOXES *************/
+.section-box {
+  background: #ffffff;
+  padding: 22px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  margin-bottom: 40px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+
+/************* SECTION TITLES *************/
+.section-title {
+  font-size: 22px;
+  margin-bottom: 10px;
+  font-weight: 600;
+  border-bottom: 2px solid #e0e0e0;
+  padding-bottom: 4px;
+}
